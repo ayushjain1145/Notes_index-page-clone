@@ -55,7 +55,7 @@
 						<button type="button" class="btn btn-secondary btn-sm mt-4 ms-4" style="border-radius:12px;background-color:lightgrey;color:black;border:1px solid white">Web Development</button>
 						
 						<p class="ms-3 mt-3 fs-4 ">HTML CSS Complet Notes in documented format</p>
-						<button class="border rounded-3 ms-5 mt w-75 text-center fs-5 " style="height:39px;font-family:arial, sans-sarif;"><i class=" ri-download-2-line "> </i> Download</button>
+						<button class="border rounded-3 ms-5 mt w-75 text-center fs-5 "  popovertarget="lod" style="height:39px;font-family:arial, sans-sarif;"><i class=" ri-download-2-line "> </i> Download</button>
 						<button class="border rounded-3 ms-5 mt-3 w-75 text-center fs-5 " popovertarget="Pay" style="height:39px;font-family:arial, sans-sarif;"><i class=" ri-paypal-line "> </i> Pay Only 399</button>
 					
 						<p class="text-center mt-4" style="font-size:13px;"><i class="ri-shield-check-line"></i> PDFs are reviewed before appearing publicly</p>
@@ -121,12 +121,43 @@
 			
 			<section>
 				<div class="w-25 border rounded-4" style="height:390px;background-color:white" id="Pay" popover>
-					<!-- <div class="   mt-4" style="width:69px;height:50px;background-color:white;margin-left:80px"> -->
-						<!-- <img src="https://etimg.etb2bimg.com/photo/72812716.cms?mod=108840" height="100%" width="100%" > -->
-							
-					<!-- </div> -->
-					<!-- <span class=" fs-6">Note Hub</span> -->
+					<p class="text-center fs-3 mt-4 ">₹ 399.00</p>
+					<p class="text-center fs-5 " style="margin-top:-13px">Pay With Note Hub <i class="ri-verified-badge-line"></i></p>
+					
+					<button class="border d-flex rounded-3" style="height:39px;width:230px;margin:20px 0px 0px 45px;background-color:#5F259F ;color:white">
+						<div class=" rounded-5 ms-5" style="width:33px;height:33px;background-color:#5F259F">
+							<img src="https://wp.logos-download.com/wp-content/uploads/2021/01/PhonePe_Logo.png?dl" height="100%" width="100%" style="border-radius:100%;">
+						</div>
+						<div class="fs-5 ms-3 mt-0">Phone Pay</div>
+					</button>
+					<button class="border d-flex rounded-3" style="height:39px;width:230px;margin:20px 0px 0px 45px;background-color:white;">
+						<div class=" rounded-5 ms-5" style="width:33px;height:33px;background-color:#5F259F;">
+							<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTya5bmOPPOTiiOxjVKQJGhTU7WlSKcwhxUPGdhjm_s37bID6G0tE3viFk&s=10" height="100%" width="100%" style="border-radius:100%;border:0px solid red;">
+						</div>
+						<div class="fs-5 ms-3 mt-0">Googel Pay</div>
+					</button>
+					<button class="border d-flex rounded-3" style="height:39px;width:230px;margin:20px 0px 0px 45px;background-color:white;">
+						<div class=" rounded-5 ms-5" style="width:33px;height:33px;background-color:#5F259F;">
+							<img src="https://img.icons8.com/color/1200/paytm.jpg" height="100%" width="100%" style="border-radius:100%;border:0px solid red;">
+						</div>
+						<div class="fs-5 ms-3 mt-0">Paytm Pay</div>
+					</button>
+					<button class="border d-flex rounded-3" style="height:39px;width:230px;margin:20px 0px 0px 45px;background-color:white;">
+						<div class=" rounded-5 ms-5" style="width:33px;height:33px;background-color:#5F259F;">
+							<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQioC67gaLCnJlIx2t717NyxVbLzVX7AEweBi8d4X8J3TXTPE1_UBHtJHY&s=10" height="100%" width="100%" style="border-radius:100%;border:0px solid red;">
+						</div>
+						<div class="fs-5 ms-3 mt-0"> Cradit Card</div>
+					</button>
+					
 				</div>
+				
+				<div class=" rounded-4 position-absolute " style="height45:px;width:290px;background-color:white;top:7%;border:0px solid red;right:-59%;z-index:2" id="lod" popover>
+					<button class="btn btn-primary ms-3" style="width:255px" type="button" disabled>
+  <span class="spinner-grow spinner-grow-sm" aria-hidden="true"></span>
+  <span role="status">Loading...</span>
+</button>
+				</div>
+				
 			</section>
 		</main>
 	</body>
